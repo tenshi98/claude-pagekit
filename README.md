@@ -411,7 +411,3 @@ de origen — están en [`skills/ATTRIBUTION.md`](skills/ATTRIBUTION.md).
 
 Si quieres cualquiera de ellas por separado, instálala desde los repos de arriba. Valen la pena
 por sí solas.
-
----
-
-MIT. Hecho por [Jon Kraayenbrink](https://jonkraayen.com) · [X](https://x.com/kraayenjon) · [LinkedIn](https://www.linkedin.com/in/jonathan-kraayenbrink/) · [Skills Agentes](https://skillsagentes.com)
