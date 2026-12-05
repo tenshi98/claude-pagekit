@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --version)",
+      "Bash(npx create-next-app*)",
+      "Bash(npx shadcn@latest*)",
+      "Bash(npx next*)",
+      "Bash(npx vercel*)",
+      "Bash(npm install*)",
+      "Bash(npm run*)",
+      "Bash(bash skills/vercel-deploy/scripts/deploy.sh*)",
+      "Bash(ls*)",
+      "Bash(cat*)",
+      "Bash(mkdir*)",
+      "Bash(cp*)",
+      "Bash(mv*)",
+      "Bash(curl -o*)",
+      "Bash(rm -rf site*)",
+      "Bash(rm -rf site/node_modules*)"
+    ]
+  }
+}

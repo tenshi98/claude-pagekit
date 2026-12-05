@@ -1,0 +1,22 @@
+{
+  "name": "pagekit",
+  "description": "Build a landing page or portfolio site from a short interview, for people who do not write code. Design, copy, deploy, and the SEO and AI-search setup that other builders skip.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jon Kraayenbrink",
+    "url": "https://skillsagentes.com"
+  },
+  "homepage": "https://skillsagentes.com",
+  "repository": "https://github.com/kraayenjon/claude-pagekit",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "landing-page",
+    "website-builder",
+    "nextjs",
+    "seo",
+    "geo",
+    "no-code"
+  ]
+}

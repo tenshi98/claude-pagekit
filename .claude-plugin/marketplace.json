@@ -1,0 +1,20 @@
+{
+  "name": "pagekit",
+  "description": "PageKit — landing page builder for Claude Code, plus the design, copy and AI-search visibility skills it runs on.",
+  "owner": {
+    "name": "Jon Kraayenbrink",
+    "url": "https://skillsagentes.com"
+  },
+  "plugins": [
+    {
+      "name": "pagekit",
+      "description": "Build a landing page or portfolio site from a short interview, for people who do not write code. Design, copy, deploy, and the SEO and AI-search setup that other builders skip.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Jon Kraayenbrink",
+        "url": "https://skillsagentes.com"
+      }
+    }
+  ]
+}
