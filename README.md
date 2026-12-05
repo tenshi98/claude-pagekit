@@ -34,7 +34,7 @@ herramienta de webs con IA: los datos estructurados, el `llms.txt` y la pasada d
 hace que una IA pueda citar tu página en vez de ignorarla.
 
 Dieciséis skills hacen el trabajo. Sin cuenta de Vercel, sin claves de API, sin registrarte en
-nada. Funciona en español y en inglés: escribe en el que quieras y te sigue.
+nada.
 
 ---
 
@@ -153,8 +153,6 @@ mantiene su licencia de origen: mira [`skills/ATTRIBUTION.md`](skills/ATTRIBUTIO
 ### 2. Pide una landing
 
 Abre tu agente y dile que quieres una web. Empieza a preguntarte por tu negocio.
-
-Escribe en inglés si lo prefieres — cambia de idioma para el resto de la sesión.
 
 ### 3. Ya está. Puedes empezar.
 
@@ -293,7 +291,7 @@ pasada de SEO, ni al revés.
 |---|---|
 | [`copywriting`](skills/copywriting/) | Titulares, propuesta de valor, botones que dicen algo |
 | [`cro`](skills/cro/) | Revisa que la página realmente convenza |
-| [`landing`](skills/landing/) | Español que suena a español, no a inglés traducido |
+| [`landing`](skills/landing/) | Español que suena a español |
 
 **Visibilidad**
 
